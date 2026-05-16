@@ -57,7 +57,7 @@ class MasterSeeder extends Seeder
             LoanProductSeeder::class,
         ]);
 
-        $demoOrg = Organization::where('slug', 'analyt-demo-org')->first();
+        $demoOrg = Organization::where('slug', 'faithful-demo-org')->first();
 
         // 2. Add some Demo Loans/Data linked to Demo Org
         // We ensure the observers catch these and create actionable tasks
@@ -73,7 +73,7 @@ class MasterSeeder extends Seeder
 
         // Fix missing organization_ids for everything created by standard seeders
         User::whereNull('organization_id')
-            ->where('email', '!=', 'owner@analytloan.com')
+            ->where('email', '!=', 'owner@faithfulfinancial.com')
             ->update(['organization_id' => $demoOrg->id]);
         Borrower::whereNull('organization_id')->update(['organization_id' => $demoOrg->id]);
         Loan::whereNull('organization_id')->update(['organization_id' => $demoOrg->id]);

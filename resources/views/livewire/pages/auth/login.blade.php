@@ -80,7 +80,7 @@ new #[Layout('layouts.guest')] #[Title('Login')] class extends Component
 
     <div class="mt-10 text-center">
         <p class="text-[#6b7180] text-sm">
-            New to Analyt Loan?
+            New to Faithful Financial Service?
             <a href="{{ route('register') }}" class="text-primary dark:text-white font-bold hover:underline ml-1" wire:navigate>
                 Create an Account
             </a>

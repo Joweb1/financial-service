@@ -1,13 +1,13 @@
-# Analyt Loan 🚀
+# Faithful Financial Service 🚀
 ### The Self-Driving Operating System for Micro-Lenders
 
-[![CI/CD Pipeline](https://github.com/Joweb1/Analyt-Loan/actions/workflows/main.yml/badge.svg)](https://github.com/Joweb1/Analyt-Loan/actions/workflows/main.yml)
-[![Latest Version](https://img.shields.io/github/v/release/Joweb1/Analyt-Loan?include_prereleases)](https://github.com/Joweb1/Analyt-Loan/releases)
+[![CI/CD Pipeline](https://github.com/Joweb1/Faithful-Financial-Service/actions/workflows/main.yml/badge.svg)](https://github.com/Joweb1/Faithful-Financial-Service/actions/workflows/main.yml)
+[![Latest Version](https://img.shields.io/github/v/release/Joweb1/Faithful-Financial-Service?include_prereleases)](https://github.com/Joweb1/Faithful-Financial-Service/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PHP Version](https://img.shields.io/badge/php-%5E8.3-blue.svg)](https://www.php.net/)
 [![Laravel Version](https://img.shields.io/badge/laravel-12.x-red.svg)](https://laravel.com/)
 
-Analyt Loan is a specialized SaaS platform designed to replace manual processes for micro-lenders and cooperative societies. It acts as a "Self-Driving Money" engine, automating the entire lending lifecycle from borrower onboarding to automated collections.
+Faithful Financial Service is a specialized SaaS platform designed to replace manual processes for micro-lenders and cooperative societies. It acts as a "Self-Driving Money" engine, automating the entire lending lifecycle from borrower onboarding to automated collections.
 
 ---
 
@@ -30,7 +30,7 @@ Analyt Loan is a specialized SaaS platform designed to replace manual processes 
 ---
 
 ## 🧠 Core Philosophy: "Self-Driving Money"
-Small lenders often lose up to 20% of their capital due to poor organization. Analyt Loan operates on three main pillars:
+Small lenders often lose up to 20% of their capital due to poor organization. Faithful Financial Service operates on three main pillars:
 1. **The Memory:** Zero-error tracking of every loan, borrower, and due date.
 2. **The Nudge:** Automated borrower engagement via Email and Push Notifications to reduce bad debt.
 3. **The Engine:** Automated interest (flat/reducing balance), fees, and penalty calculations.
@@ -69,8 +69,8 @@ Small lenders often lose up to 20% of their capital due to poor organization. An
 ### Local Installation
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Joweb1/Analyt-Loan.git
-   cd Analyt-Loan
+   git clone https://github.com/Joweb1/Faithful-Financial-Service.git
+   cd Faithful-Financial-Service
    ```
 2. **Install dependencies:**
    ```bash
@@ -100,7 +100,7 @@ Small lenders often lose up to 20% of their capital due to poor organization. An
 | :--- | :--- | :--- |
 | `DB_CONNECTION` | `sqlite` | `mysql` |
 | `DB_HOST` | N/A | `sql100.iceiy.com` |
-| `DB_DATABASE` | `database/database.sqlite` | `icei_41195783_analytloan` |
+| `DB_DATABASE` | `database/database.sqlite` | `icei_41195783_faithful` |
 | `APP_ENV` | `local` | `production` |
 | `APP_DEBUG` | `true` | `false` |
 | `CRON_TOKEN` | *Random String* | *Secure Random String* |

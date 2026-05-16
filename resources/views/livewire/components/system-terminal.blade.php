@@ -19,7 +19,7 @@
                 <div class="size-3 rounded-full bg-yellow-500 shadow-[0_0_8px_rgba(234,179,8,0.4)]"></div>
                 <div class="size-3 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.4)]"></div>
             </div>
-            <span class="text-[10px] text-gray-400 font-black uppercase tracking-[0.2em] ml-4">Analyt Core Kernel / Diagnostic Console</span>
+            <span class="text-[10px] text-gray-400 font-black uppercase tracking-[0.2em] ml-4">Faithful Core Kernel / Diagnostic Console</span>
         </div>
         <div class="flex items-center gap-3">
             <div class="flex items-center gap-2 px-3 py-1 bg-white/5 rounded-full border border-white/5">
@@ -50,7 +50,7 @@
 
     <!-- Terminal Output -->
     <div id="terminal-body" class="p-6 flex-1 font-mono text-[11px] overflow-y-auto terminal-scroll space-y-1.5 h-80 bg-[#050811] custom-scrollbar">
-        <p class="text-gray-500 mb-4 opacity-50 tracking-tighter">*** ANALYT LOAN 2.0 SYSTEM DIAGNOSTIC INTERFACE ***</p>
+        <p class="text-gray-500 mb-4 opacity-50 tracking-tighter">*** FAITHFUL FINANCIAL SERVICE 2.0 SYSTEM DIAGNOSTIC INTERFACE ***</p>
         
         @forelse($logs as $log)
             <div class="flex gap-3 group" wire:key="log-{{ $log['id'] }}">

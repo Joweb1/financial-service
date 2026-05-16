@@ -28,7 +28,7 @@ class SyncSqliteToSupabaseCommand extends Command
         $pgsql = DB::connection('pgsql');
 
         // 1. Identify Target Users in SQLite
-        $targetEmails = ['admin@analyt.com', 'nahjonah@gmail.com', 'nahjonah00@gmail.com'];
+        $targetEmails = ['admin@faithfulfinancial.com', 'nahjonah@gmail.com', 'nahjonah00@gmail.com'];
         $targetNames = ['Test user'];
 
         $users = $sqlite->table('users')

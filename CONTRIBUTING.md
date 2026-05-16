@@ -1,6 +1,6 @@
-# Contributing to Analyt Loan 🤝
+# Contributing to Faithful Financial Service 🤝
 
-Thank you for your interest in contributing to Analyt Loan! We welcome contributions from developers of all skill levels to help make this platform better for micro-lenders everywhere.
+Thank you for your interest in contributing to Faithful Financial Service! We welcome contributions from developers of all skill levels to help make this platform better for micro-lenders everywhere.
 
 ---
 
@@ -56,4 +56,4 @@ Before submitting a pull request, please ensure:
 ---
 
 ## 📄 License
-By contributing to Analyt Loan, you agree that your contributions will be licensed under its [MIT License](LICENSE.md).
+By contributing to Faithful Financial Service, you agree that your contributions will be licensed under its [MIT License](LICENSE.md).

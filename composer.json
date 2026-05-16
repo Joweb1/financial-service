@@ -1,8 +1,8 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "faithful/financial-service",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
+    "description": "Faithful Financial Service - The Self-Driving Operating System for Micro-Lenders.",
     "keywords": [
         "laravel",
         "framework"

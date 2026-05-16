@@ -20,7 +20,8 @@
                             <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white">
                                 <span class="material-symbols-outlined text-[24px]">account_balance</span>
                             </div>
-                            <h1 class="text-primary dark:text-white text-2xl font-bold leading-none tracking-tight">Analyt</h1>
+                            <h1 class="text-primary dark:text-white text-2xl font-bold leading-none tracking-tight">Faithful</h1>
+
                         </div>
                     </a>
                 </div>

@@ -163,7 +163,8 @@
         <!-- Footer -->
         <div class="pt-6 border-t border-slate-100 text-center">
             <p class="text-[8px] text-slate-400 font-medium italic">
-                This document is a computer-generated financial report from the Analyt Loan Management System. 
+                This document is a computer-generated financial report from the Faithful Financial Service Management System.
+ 
                 All data presented is subject to internal audit and verification. 
                 &copy; {{ date('Y') }} {{ $organization->name }}. All rights reserved.
             </p>

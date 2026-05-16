@@ -110,7 +110,7 @@
             @endif
             <div id="sidebar-logo-text" class="flex flex-col">
                 <h1 class="text-primary dark:text-white text-base font-bold leading-none tracking-tight">
-                    {{ $org->name ?? 'Analyt' }}
+                    {{ $org->name ?? 'Faithful' }}
                 </h1>
                 <span class="text-slate-400 text-[10px] font-medium mt-1 uppercase tracking-wider">
                     {{ $org ? 'Self-Driving Money' : 'Self-Driving Bank' }}

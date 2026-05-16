@@ -60,8 +60,8 @@ class BelongsToOrganizationTraitTest extends TestCase
         Loan::factory()->create(['organization_id' => $org1->id]);
         Loan::factory()->create(['organization_id' => $org2->id]);
 
-        $appOwner = User::factory()->create(['email' => 'admin@analyt.ng']);
-        config(['app.owner' => 'admin@analyt.ng']);
+        $appOwner = User::factory()->create(['email' => 'admin@faithfulfinancial.com']);
+        config(['app.owner' => 'admin@faithfulfinancial.com']);
 
         $this->actingAs($appOwner);
 

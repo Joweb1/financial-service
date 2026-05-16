@@ -17,9 +17,9 @@ class OrganizationSeeder extends Seeder
     {
         $password = Hash::make('password');
 
-        // 1. Create App Owner (owner@analytloan.com)
+        // 1. Create App Owner (owner@faithfulfinancial.com)
         $appOwner = User::firstOrCreate(
-            ['email' => 'owner@analytloan.com'],
+            ['email' => 'owner@faithfulfinancial.com'],
             [
                 'name' => 'App Owner',
                 'type' => 'owner',
@@ -30,12 +30,12 @@ class OrganizationSeeder extends Seeder
         );
         $appOwner->assignRole('App Owner');
 
-        // 2. Create "Analyt Demo Org"
+        // 2. Create "Faithful Demo Org"
         $demoOrg = Organization::firstOrCreate(
-            ['slug' => 'analyt-demo-org'],
+            ['slug' => 'faithful-demo-org'],
             [
-                'name' => 'Analyt Demo Org',
-                'email' => 'demo@analytloan.com',
+                'name' => 'Faithful Demo Org',
+                'email' => 'demo@faithfulfinancial.com',
                 'status' => 'active',
                 'kyc_status' => 'approved',
                 'owner_id' => $appOwner->id,
@@ -44,7 +44,7 @@ class OrganizationSeeder extends Seeder
 
         // 3. Create Admin
         $admin = User::firstOrCreate(
-            ['email' => 'admin@analytloan.com'],
+            ['email' => 'admin@faithfulfinancial.com'],
             [
                 'name' => 'Demo Admin',
                 'type' => 'admin',
@@ -57,7 +57,7 @@ class OrganizationSeeder extends Seeder
 
         // 4. Create Staff
         $staff = User::firstOrCreate(
-            ['email' => 'staff@analytloan.com'],
+            ['email' => 'staff@faithfulfinancial.com'],
             [
                 'name' => 'Demo Staff',
                 'type' => 'staff',
@@ -70,7 +70,7 @@ class OrganizationSeeder extends Seeder
 
         // 5. Create Borrower
         $borrower = User::firstOrCreate(
-            ['email' => 'borrower@analytloan.com'],
+            ['email' => 'borrower@faithfulfinancial.com'],
             [
                 'name' => 'Demo Borrower',
                 'type' => 'customer',
@@ -93,7 +93,7 @@ class OrganizationSeeder extends Seeder
 
         // 6. Create Saver
         $saver = User::firstOrCreate(
-            ['email' => 'saver@analytloan.com'],
+            ['email' => 'saver@faithfulfinancial.com'],
             [
                 'name' => 'Demo Saver',
                 'type' => 'customer',
@@ -115,7 +115,7 @@ class OrganizationSeeder extends Seeder
 
         // 7. Create Guarantor
         $guarantor = User::firstOrCreate(
-            ['email' => 'guarantor@analytloan.com'],
+            ['email' => 'guarantor@faithfulfinancial.com'],
             [
                 'name' => 'Demo Guarantor',
                 'type' => 'customer',

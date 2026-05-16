@@ -22,8 +22,8 @@ class Settings extends Component
             abort(403);
         }
 
-        $this->platformName = PlatformSetting::get('platform_name', 'Analyt');
-        $this->supportEmail = PlatformSetting::get('support_email', 'support@analyt.com');
+        $this->platformName = PlatformSetting::get('platform_name', 'Faithful');
+        $this->supportEmail = PlatformSetting::get('support_email', 'support@faithfulfinancial.com');
         $this->allowNewRegistrations = (bool) PlatformSetting::get('allow_new_registrations', true);
         $this->maintenanceMode = (bool) PlatformSetting::get('maintenance_mode', false);
     }

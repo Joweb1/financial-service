@@ -25,7 +25,7 @@
 <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
 <span class="material-symbols-outlined text-xl">account_balance</span>
 </div>
-<h2 class="text-xl font-bold tracking-tight">Analyt Loan</h2>
+<h2 class="text-xl font-bold tracking-tight">Faithful Financial Service</h2>
 </div>
 <nav class="hidden md:flex items-center gap-10">
 <a class="text-sm font-medium opacity-70 hover:opacity-100 transition-opacity" href="#">Features</a>
@@ -57,7 +57,7 @@
 <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
 <span class="material-symbols-outlined text-xl">account_balance</span>
 </div>
-<h2 class="text-xl font-bold tracking-tight">Analyt Loan</h2>
+<h2 class="text-xl font-bold tracking-tight">Faithful Financial Service</h2>
 </div>
 <div class="flex flex-wrap justify-center gap-8 text-sm opacity-60">
 <a class="hover:opacity-100" href="#">Terms of Service</a>
@@ -71,7 +71,7 @@
 </div>
 </div>
 <div class="mt-12 text-center text-xs opacity-40">
-                    © 2024 Analyt Loan Technologies Limited. All rights reserved.
+                    © 2024 Faithful Financial Service Technologies Limited. All rights reserved.
                 </div>
 </div>
 </footer>
@@ -83,7 +83,7 @@
             <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
                 <span class="material-symbols-outlined text-xl">account_balance</span>
             </div>
-            <h2 class="text-xl font-bold tracking-tight">Analyt Loan</h2>
+            <h2 class="text-xl font-bold tracking-tight">Faithful Financial Service</h2>
         </div>
         <button id="close-menu">
             <span class="material-symbols-outlined">close</span>

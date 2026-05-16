@@ -3,10 +3,10 @@
         filtersVisible: @entangle('showFilters') 
      }" 
      x-init="
-        if (localStorage.getItem('analyt_customer_filters') !== null) {
-            filtersVisible = localStorage.getItem('analyt_customer_filters') === 'true';
+        if (localStorage.getItem('faithful_customer_filters') !== null) {
+            filtersVisible = localStorage.getItem('faithful_customer_filters') === 'true';
         }
-        $watch('filtersVisible', value => localStorage.setItem('analyt_customer_filters', value))
+        $watch('filtersVisible', value => localStorage.setItem('faithful_customer_filters', value))
      ">
     @php
         $isKycApproved = Auth::user()->organization && Auth::user()->organization->kyc_status === 'approved';

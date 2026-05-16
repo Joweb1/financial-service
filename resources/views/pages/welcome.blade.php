@@ -15,7 +15,7 @@
                                 The Self-Driving Bank for <span class="text-primary/60 dark:text-white/60">Modern Lending</span>
 </h1>
 <p class="max-w-[540px] text-lg leading-relaxed text-gray-600 dark:text-gray-400 md:text-xl">
-                                Automate your entire loan lifecycle. From origination to collections, Analyt Loan scales your Nigerian fintech with AI-driven precision and local market expertise.
+                                Automate your entire loan lifecycle. From origination to collections, Faithful Loan scales your Nigerian fintech with AI-driven precision and local market expertise.
                             </p>
 <div class="flex flex-col gap-4 sm:flex-row">
 <button class="flex h-14 items-center justify-center rounded-xl bg-primary px-8 text-base font-bold text-white shadow-xl shadow-primary/20 transition-all hover:-translate-y-1 hover:shadow-2xl active:translate-y-0">
@@ -31,7 +31,7 @@
 <!-- Dashboard Mockup Placeholder -->
 <div class="relative rounded-2xl bg-white p-2 shadow-2xl dark:bg-gray-800 ring-1 ring-gray-100 dark:ring-gray-700">
 <div class="overflow-hidden rounded-xl bg-gray-50 dark:bg-gray-900 aspect-[4/3] relative">
-<div class="absolute inset-0 bg-cover bg-center" data-alt="Analyt Loan dashboard visualization showing loan pulse charts and data tables" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_jEWYLYjM5o8XUnYHdVJyNWDeNBGLKizSskeIiSJXmbYVdKBpMN7A1UaGPNoGRiF2Chh2WJbnIFJ__CiAuZ6fblXNC7vFPwC2JFZvX2cf2cTVolJpesXFXqbbaNxwAiAkljyQ_VEdVs1ZnDOOuh5RrmenMJ4oSjyJz5M8Vtrl6CyMs4yTS_kZBndaSIlWBTpraH2D_vAmOfrELow3Yo6yRUywexvYIPeKwgg-zxbbthRQuqqIWUlD2xzxWZhBxoOwlDV1k3Y8BgE');"></div>
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Faithful Financial Service dashboard visualization showing loan pulse charts and data tables" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_jEWYLYjM5o8XUnYHdVJyNWDeNBGLKizSskeIiSJXmbYVdKBpMN7A1UaGPNoGRiF2Chh2WJbnIFJ__CiAuZ6fblXNC7vFPwC2JFZvX2cf2cTVolJpesXFXqbbaNxwAiAkljyQ_VEdVs1ZnDOOuh5RrmenMJ4oSjyJz5M8Vtrl6CyMs4yTS_kZBndaSIlWBTpraH2D_vAmOfrELow3Yo6yRUywexvYIPeKwgg-zxbbthRQuqqIWUlD2xzxWZhBxoOwlDV1k3Y8BgE');"></div>
 <div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
 <!-- Floating Omnibar UI Element -->
 <div class="absolute bottom-10 left-1/2 w-4/5 -translate-x-1/2 transform rounded-full bg-white/95 dark:bg-gray-800/95 p-3 shadow-2xl backdrop-blur-sm ring-1 ring-black/5 flex items-center gap-4">
@@ -71,11 +71,11 @@
 </div>
 </div>
 </section>
-<!-- Why Analyt Section -->
+<!-- Why Faithful Section -->
 <section class="py-24 md:py-32">
 <div class="mx-auto max-w-[1200px] px-6">
 <div class="mb-20 flex max-w-[720px] flex-col gap-4">
-<h2 class="text-4xl font-black tracking-tight md:text-5xl">Why Analyt?</h2>
+<h2 class="text-4xl font-black tracking-tight md:text-5xl">Why Faithful?</h2>
 <p class="text-lg text-gray-600 dark:text-gray-400">
                             Experience the future of automated lending with a platform built specifically for the Nigerian market. No more manual spreadsheets or disjointed processes.
                         </p>
@@ -212,3 +212,4 @@
 </div>
 </section>
 </x-home-layout>
+ayout>

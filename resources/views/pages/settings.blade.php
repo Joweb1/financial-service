@@ -55,7 +55,7 @@
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div class="flex flex-col gap-2">
                                 <label class="text-sm font-bold text-gray-700 dark:text-gray-300">Bank Name</label>
-                                <input class="rounded-xl border-gray-200 dark:border-gray-700 dark:bg-gray-900 focus:ring-accent-blue focus:border-accent-blue text-sm" type="text" value="Analyt Financial Services Ltd"/>
+                                <input class="rounded-xl border-gray-200 dark:border-gray-700 dark:bg-gray-900 focus:ring-accent-blue focus:border-accent-blue text-sm" type="text" value="Faithful Financial Services Ltd"/>
                             </div>
                             <div class="flex flex-col gap-2">
                                 <label class="text-sm font-bold text-gray-700 dark:text-gray-300">Registration Number (RC)</label>

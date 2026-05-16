@@ -8,7 +8,7 @@
                 <div class="size-16 bg-slate-950 rounded flex items-center justify-center text-white font-black text-3xl">A</div>
             @endif
             <div>
-                <h1 class="text-2xl font-black uppercase tracking-tight">{{ $user->organization->name ?? 'Analyt Loan' }}</h1>
+                <h1 class="text-2xl font-black uppercase tracking-tight">{{ $user->organization->name ?? 'Faithful Financial Service' }}</h1>
                 <p class="text-xs font-bold text-slate-500 uppercase tracking-widest">{{ $user->organization->address ?? 'Nigeria' }}</p>
                 <p class="text-[10px] font-bold text-slate-400 mt-1">{{ $user->organization->email ?? '' }} | {{ $user->organization->phone ?? '' }}</p>
             </div>
@@ -99,7 +99,8 @@
             <p class="text-[9px] font-bold text-slate-500">Managing Director / Branch Manager</p>
         </div>
         <div class="text-right">
-            <p class="text-[10px] font-bold text-slate-400">Analyt Loan • Automated Lending System</p>
+            <p class="text-[10px] font-bold text-slate-400">Faithful Financial Service • Automated Lending System</p>
+
             <p class="text-[9px] text-slate-300">This is a computer-generated statement and does not require a physical stamp unless requested.</p>
         </div>
     </div>

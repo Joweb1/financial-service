@@ -41,7 +41,7 @@
                                 <div class="size-10 rounded-full bg-cover bg-center" data-alt="Professional Nigerian woman profile" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuApBpi0Q654JKPNpjNB6CBU78KtSqOCqf4vQIh9PKgL9PmA6BQVtoRzz3QNrW1CaUng-q4eA_1cJi3yMXdTPPHgxtqcBA2d0hPcoSFZMLklQjxf-HMVTTzhRQODx0gOqAVTqG8HTzo-DoS3p3ahpyAWg6C-V-BbR7SVW86Lwa3WdYe6_k6rXBmd1iZ2Q2R-VWGteHcBWnAYweEzG494_LNbFJjJvwRjoSyu-9pwsrEYf-SlsQpBEdun2QDhitVAROv3l976XH27OnpA');"></div>
                                 <div class="flex flex-col">
                                     <p class="text-sm font-bold dark:text-white">Chinelo Okafor</p>
-                                    <p class="text-xs text-[#716b80]">c.okafor@analyt.ng</p>
+                                    <p class="text-xs text-[#716b80]">c.okafor@faithfulfinancial.com</p>
                                 </div>
                             </div>
                         </td>
@@ -77,7 +77,7 @@
                                 <div class="size-10 rounded-full bg-cover bg-center" data-alt="Middle aged Nigerian man with glasses" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDt3EW_OYpV9zXJ0TrPQzpAUW_BUGcVYJfIF0vUIjdMO6rp9au_DJtbjTNfvx0Ze7Fr-8FYM3mXnw9lUAAsYLMmOorwlJYwce6mQZcfYLmyOPxUhd3X0Op2hCz2tFglULr5cpEH6SIZCIfpgrmJHVobpojEX_z3FAToJuT8_K2UzBOD1IMbojBf3LePVW84gbQRYgD0l6EODnJjqp7lsISPuKIRLN2Xuss6fI_XKfXRqMAEPG9y8-uM35tuJfNpfYTYGA4bC_omQNf');"></div>
                                 <div class="flex flex-col">
                                     <p class="text-sm font-bold dark:text-white">Ibrahim Musa</p>
-                                    <p class="text-xs text-[#716b80]">musa.vault@analyt.ng</p>
+                                    <p class="text-xs text-[#716b80]">musa.vault@faithfulfinancial.com</p>
                                 </div>
                             </div>
                         </td>
@@ -113,7 +113,7 @@
                                 <div class="size-10 rounded-full bg-cover bg-center" data-alt="Young professional woman profile" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWzRsZL_kqdsTH42nwJDdCyiIq0aD9f4YSCsaJv4Bdicafh15jcTdanHt1EwKo4U1q9SWiDlIoNwhqrXvBz_jid0A9_yY08xQYKByiEc9XTDVv4oS5wZlmqeTTLVe2A8G68mnj1AGTcyyUzvRUnvZnB4N3B0_Xbfse70XlLx7q1YqQT-7JYdMjdzMLXoklTXl_cHHUaN66rUFH971WGRsnZPmQTXbFYH7x5lHYMo74Q6-QLLKOGHd8055e-qkA83hmWaTys6voN5tS');"></div>
                                 <div class="flex flex-col">
                                     <p class="text-sm font-bold dark:text-white">Fatimah Yusuf</p>
-                                    <p class="text-xs text-[#716b80]">f.yusuf@analyt.ng</p>
+                                    <p class="text-xs text-[#716b80]">f.yusuf@faithfulfinancial.com</p>
                                 </div>
                             </div>
                         </td>
@@ -149,7 +149,7 @@
                                 <div class="size-10 rounded-full bg-cover bg-center" data-alt="Young Nigerian man headshot" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDX3G8vsh9p6MMXE3BtZnVK2UV6ntz-jtONC0TfJZKTV37IxhrzB8l2ip7kj-Jw39gcHkBqXdIB82GpbxjXkJeTPZsGvEL81rhmnud7OGskGqUHDKs79uQ-PC_gvsPVH8Fo6GnDNYk4iq5vyFfnaAkcKhxBU__QuPDButqEc_Kq8fkBj6mXEZD4j2dFM0OU3jhnIID_yekctQyGXwxcX_oSAPV2DlqWwisDQIzNUSz33HdXOwdL_ThCNRhQK2AZFySXgDpRU9Ea6a2_');"></div>
                                 <div class="flex flex-col">
                                     <p class="text-sm font-bold dark:text-white">Emeka Obi</p>
-                                    <p class="text-xs text-[#716b80]">e.obi@analyt.ng</p>
+                                    <p class="text-xs text-[#716b80]">e.obi@faithfulfinancial.com</p>
                                 </div>
                             </div>
                         </td>
@@ -198,7 +198,7 @@
             <div class="px-8 pt-8 pb-4 flex justify-between items-start">
                 <div class="text-left">
                     <h2 class="text-primary dark:text-white tracking-tight text-[26px] font-extrabold leading-tight">Invite Team Member</h2>
-                    <p class="text-[#6b7180] dark:text-slate-400 text-sm font-medium leading-normal mt-1">Grant your team access to Analyt Loan 2.0</p>
+                    <p class="text-[#6b7180] dark:text-slate-400 text-sm font-medium leading-normal mt-1">Grant your team access to Faithful Financial Service 2.0</p>
                 </div>
                 <button id="closeInviteModalBtn" class="text-slate-400 hover:text-primary transition-colors">
                     <span class="material-symbols-outlined">close</span>

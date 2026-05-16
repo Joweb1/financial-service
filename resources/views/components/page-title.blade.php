@@ -1,5 +1,5 @@
 @php
-    $baseTitle = 'Analyt Loan';
+    $baseTitle = 'Faithful Financial Service';
     
     if (Auth::check() && Auth::user()->organization) {
         $baseTitle = Auth::user()->organization->name;

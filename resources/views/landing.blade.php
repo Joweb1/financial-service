@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Analyt Loan 2.0</title>
+    <title>Faithful Financial Service 2.0</title>
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700|google-sans:400,500,600,700" rel="stylesheet" />
     @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -20,7 +20,7 @@
         <h1 class="text-4xl md:text-6xl font-bold mb-4">The Self-Driving Operating System for Micro-Lenders.</h1>
         <p class="text-lg md:text-xl text-gray-600 mb-8">Making lending as simple as sending an email.</p>
         <div class="flex justify-center mb-10">
-            <img src="https://placehold.co/800x400" alt="Analyt Loan 2.0 Dashboard" class="rounded-2xl shadow-lg">
+            <img src="https://placehold.co/800x400" alt="Faithful Financial Service 2.0 Dashboard" class="rounded-2xl shadow-lg">
         </div>
         <a href="#" class="bg-blue-600 text-white font-bold py-4 px-8 rounded-2xl text-lg hover:bg-blue-700 transition">Start Your Engine</a>
     </section>
@@ -28,7 +28,7 @@
     <!-- "Lemonade Stand" Analogy Section -->
     <section class="text-center py-20 px-4 bg-gray-50">
         <div class="max-w-3xl mx-auto">
-            <p class="text-xl md:text-2xl leading-relaxed">Imagine you run a lemonade stand, but 100 people promise to pay you later. You can't remember them all. Analyt Loan is the 'Robot Assistant' that remembers who drank the lemonade, calculates the bill, and sends them a text message to pay you back.</p>
+            <p class="text-xl md:text-2xl leading-relaxed">Imagine you run a lemonade stand, but 100 people promise to pay you later. You can't remember them all. Faithful Financial Service is the 'Robot Assistant' that remembers who drank the lemonade, calculates the bill, and sends them a text message to pay you back.</p>
         </div>
     </section>
 

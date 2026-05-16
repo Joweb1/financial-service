@@ -14,7 +14,7 @@ class NativeAppServiceProvider implements ProvidesPhpIni
     public function boot(): void
     {
         Window::open()
-            ->title('Analyt Loan 2.0')
+            ->title('Faithful Financial Service 2.0')
             ->width(1280)
             ->height(800)
             ->minWidth(1024)

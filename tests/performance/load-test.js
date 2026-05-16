@@ -19,7 +19,7 @@ export default function () {
   
   check(res, {
     'status is 200': (r) => r.status === 200,
-    'content is present': (r) => r.body.includes('Analyt Loan'),
+    'content is present': (r) => r.body.includes('Faithful Financial Service'),
   });
 
   sleep(1);

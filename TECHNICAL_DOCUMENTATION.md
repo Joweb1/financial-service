@@ -1,6 +1,6 @@
 # Technical Documentation & System Architecture
 
-This document provides an in-depth technical overview of the Analyt Loan platform, covering its architecture, core subsystems, configuration, and deployment intricacies. It is intended for developers, system administrators, and technical auditors.
+This document provides an in-depth technical overview of the Faithful Financial Service platform, covering its architecture, core subsystems, configuration, and deployment intricacies. It is intended for developers, system administrators, and technical auditors.
 
 ---
 
@@ -69,7 +69,7 @@ Shared hosting environments often lack SSH access, so automation is triggered vi
 | `DB_CONNECTION` | Database driver | `mysql` |
 | `DB_HOST` | Database server IP/Host | `sql100.iceiy.com` |
 | `DB_PORT` | Port number | `3306` |
-| `DB_DATABASE` | Database name | `icei_41195783_analytloan` |
+| `DB_DATABASE` | Database name | `icei_41195783_faithful` |
 | `DB_USERNAME` | Database user | `icei_41195783` |
 | `DB_PASSWORD` | Database password | *(Secure)* |
 
@@ -122,12 +122,12 @@ For security, the application code should sit **outside** `public_html`.
 
 ```text
 /home/username/
-├── analyt-loan/         <-- Repository content here
+├── faithful-financial-service/         <-- Repository content here
 │   ├── app/
 │   ├── .env
 │   └── ...
 └── public_html/         <-- Web Root
-    └── (Symlink to /home/username/analyt-loan/public)
+    └── (Symlink to /home/username/faithful-financial-service/public)
 ```
 
 ### 5.2 Storage Linking
